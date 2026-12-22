@@ -46,6 +46,7 @@ jobs:
   wheels-macos:
     name: Wheels for OS X
     runs-on: macos-latest
+    if: false
     steps:
       - uses: actions/checkout@v2
       - name: Set up Python
@@ -137,6 +138,7 @@ jobs:
           - aarch64
           - ppc64le
           - s390x
+          - riscv64
     steps:
       - uses: actions/checkout@v2.1.0
 #      - name: Login to Docker Hub
